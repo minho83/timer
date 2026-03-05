@@ -1,0 +1,92 @@
+export const t = {
+  // App
+  appTitle: '맵 타이머',
+  appSubtitle: '어둠의전설 맵 이동 타이머',
+
+  // Timer
+  start: '시작',
+  stop: '정지',
+  reset: '초기화',
+  lap: '구간',
+  elapsed: '경과 시간',
+  splitTime: '구간 시간',
+  totalTime: '총 시간',
+  lapType: '유형',
+  lapLabel: '라벨',
+  auto: '자동',
+  manual: '수동',
+  noLaps: '기록된 구간이 없습니다',
+
+  // Capture
+  startCapture: '화면 공유 시작',
+  stopCapture: '화면 공유 중지',
+  capturing: '화면 공유 중',
+  notCapturing: '화면 공유 안됨',
+  selectROI: 'ROI 설정',
+  clearROI: 'ROI 초기화',
+  roiSet: 'ROI 설정됨',
+  roiNotSet: 'ROI 미설정',
+  confirm: '확인',
+  reselect: '다시 선택',
+  cancel: '취소',
+  roiGuide: '맵 이름이 표시되는 영역을 드래그하여 선택하세요',
+
+  // Detection
+  detecting: '감지중',
+  detectionOff: '감지 꺼짐',
+  startDetection: '감지 시작',
+  stopDetection: '감지 중지',
+  mapChanged: '맵 변경 감지!',
+  diffScore: '차이값',
+
+  // Alarm
+  alarms: '알람',
+  addAlarm: '알람 추가',
+  editAlarm: '알람 수정',
+  deleteAlarm: '삭제',
+  alarmName: '알람 이름',
+  targetTime: '목표 시간',
+  alarmType: '알람 유형',
+  exact: '정시',
+  exceed: '초과',
+  under: '미달',
+  soundSelect: '알람 소리',
+  preview: '미리듣기',
+  visualOptions: '시각 효과',
+  flash: '화면 깜빡임',
+  colorChange: '색상 변경',
+  overlay: '오버레이',
+  dismiss: '확인',
+  alarmTriggered: '알람!',
+  save: '저장',
+
+  // Settings
+  settings: '설정',
+  displaySettings: '표시 설정',
+  displayFormat: '시간 형식',
+  detectionSettings: '감지 설정',
+  sensitivityLabel: '민감도',
+  detectionInterval: '감지 간격',
+  debounceDelay: '디바운스',
+  alarmSettings: '알람 설정',
+  volume: '볼륨',
+  defaultSound: '기본 소리',
+  generalSettings: '일반',
+  autoDetect: '타이머 시작 시 자동 감지',
+  compactOpacity: '컴팩트 모드 투명도',
+  resetSettings: '설정 초기화',
+  close: '닫기',
+
+  // View
+  compactMode: '컴팩트',
+  fullMode: '전체',
+  latestLap: '최근 구간',
+
+  // Keyboard
+  shortcuts: '단축키',
+  shortcutToggle: 'Space: 시작/정지',
+  shortcutLap: 'Enter: 구간 기록',
+  shortcutReset: 'R: 초기화',
+  shortcutMode: 'M: 모드 전환',
+  shortcutDismiss: 'Esc: 알람 해제',
+} as const;

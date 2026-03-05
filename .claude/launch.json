@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "map-timer-dev",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["map-timer/dev.js"],
+      "port": 5173
+    }
+  ]
+}
